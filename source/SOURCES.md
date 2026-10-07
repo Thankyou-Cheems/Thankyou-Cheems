@@ -1,6 +1,6 @@
 # Profile artwork and content
 
-The card layout, typography treatment and Sigua map illustration are original work for this profile. No code or artwork was copied from PekingSpades/PekingSpades; its README provided a reference for a compact portfolio and theme-aware cards.
+The card layout, typography treatment and contribution-chart geometry are original work for this profile. No code or artwork was copied from PekingSpades/PekingSpades; its README provided a reference for a compact portfolio and theme-aware cards.
 
 ## Bomana screenshot
 
@@ -11,11 +11,18 @@ The card layout, typography treatment and Sigua map illustration are original wo
 - The screenshot is public marketing material. It does not imply that all pictured functionality is included in the public source. Lite / Standard source is public; Enhanced implementation and data remain private.
 - `bomana-preview.jpg.b64` is the self-contained preview input. SVG output embeds it; no external image fetch is required.
 
-## Sigua
+## SiguaD / 丝瓜地
 
-- Public product site: https://sigua.ruikang.wang/
-- Product scope: Squad maps, line-of-sight and ballistics analysis.
-- The image is an original map illustration, explicitly labeled as such, not a screenshot. No private repository content was accessed for this profile.
+- Public portal: https://siguad.icu/
+- China-edition catalog: https://armor.siguad.icu/sigua/
+- International catalog: https://armor.siguad.icu/squad/
+- Shared wiki: https://wiki.siguad.icu/
+- Original brand SVG: https://wiki.siguad.icu/assets/brand/siguad-wiki-logo.svg
+- Public ZTD05 vehicle render: https://wiki.siguad.icu/assets/vehicles/cards/china/6c41cd8897bf8a5ad4f915b9a9fde17c534a97292e9e268cb4a0ace8b3d37fec.webp
+- The card is a custom product overview using actual public brand/model artwork, not a screenshot. ZTD05 was converted from transparent WebP to palette PNG; brand SVG was rasterized and resized. Both are embedded as data images, with no external request at render time.
+- Product features were checked against served frontend assets, public release notes (https://armor.siguad.icu/updates.json), and live public route responses on October 7, 2026. Browser interaction was not tested.
+- The source site attributes game assets to Offworld Industries and corresponding rights holders, with China-edition materials attributed to Tencent and corresponding rights holders. Public availability is not a transfer of copyright or blanket relicensing.
+- No private Sigua repository was read for this profile.
 
 ## Contributions
 
@@ -28,4 +35,12 @@ PR authors and states checked October 7, 2026 through GitHub:
 
 ## Maintenance
 
-Edit `source/profile.json`, then run `python3 scripts/generate_profile.py` from any working directory. The generator uses only the Python standard library and creates `README.md` plus twelve SVGs. There is no scheduled job or new CI workflow. PR statuses are a dated snapshot and should be rechecked when edited.
+Edit `source/profile.json`, then run `python3 scripts/generate_profile.py` from any working directory. The generator uses only the Python standard library and creates `README.md` plus sixteen SVGs. There is no scheduled job or new CI workflow. PR statuses are a dated snapshot and should be rechecked when edited.
+
+## Daily contribution calendar
+
+The isometric green calendar is generated from GitHub's public contribution calendar: https://github.com/users/Thankyou-Cheems/contributions . It records the original daily counts and GitHub color levels, with no extra private-commit counts added. Dates are GitHub's week-aligned calendar window. Counts include qualifying contribution events, not only commits. See https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference .
+
+Private activity is reflected when the user's existing GitHub contribution visibility setting includes it. No repository identities, titles, commit messages, file contents, or private/public breakdown are included in the input or output. The recorded coverage is unknown because this generator does not inspect or change account settings.
+
+`source/contributions.json` contains the aggregate daily data. `scripts/refresh_contributions.py` manually refreshes it from the public page and generates the four calendar SVGs, without credentials, private repository access, commits or pushes. Then run `python3 scripts/generate_profile.py` to refresh the README's date/count alt text. No scheduled workflow is installed.

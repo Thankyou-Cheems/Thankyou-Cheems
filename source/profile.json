@@ -63,25 +63,71 @@
     },
     {
       "id": "sigua",
-      "name": "Sigua",
-      "kicker": "02 / SQUAD MAP TOOLS",
-      "subtitle": "Maps. Sightlines. Ballistics.",
+      "name": "SiguaD",
+      "kicker": "02 / LIVE SQUAD COMMUNITY TOOLKIT",
+      "subtitle": "Explore. Inspect. Compare.",
       "mobile_subtitle": [
-        "Maps. Sightlines.",
-        "Ballistics."
+        "Explore. Inspect. Compare."
       ],
       "lines": [
-        "Map and visibility analysis",
-        "for Squad."
+        "3D armor, ballistics and vehicle data.",
+        "Built for the Squad community."
       ],
-      "tag": "SQUAD MAP TOOLS",
-      "url": "https://sigua.ruikang.wang/",
-      "alt": "Sigua. Original illustrative map artwork, not a product screenshot.",
-      "body": "Map, line-of-sight and ballistics analysis tools for Squad. Original map illustration above; not a product screenshot.",
+      "tag": "SQUAD COMMUNITY TOOLKIT",
+      "url": "https://siguad.icu/",
+      "alt": "SiguaD: dual-edition Squad vehicle catalogs, 3D armor and ballistics, vehicle duels and a shared wiki. Public product model artwork; not a UI screenshot.",
+      "body": "A live toolkit for Squad and its China edition: dual-edition vehicle catalogs, 3D armor and internal-component inspection, penetration and blast analysis, gunner-sight demos, vehicle duels, and a shared vehicle / weapon / faction wiki.",
       "links": [
         [
-          "Visit Sigua",
-          "https://sigua.ruikang.wang/"
+          "Portal",
+          "https://siguad.icu/"
+        ],
+        [
+          "China edition",
+          "https://armor.siguad.icu/sigua/"
+        ],
+        [
+          "International edition",
+          "https://armor.siguad.icu/squad/"
+        ],
+        [
+          "Vehicle duels",
+          "https://armor.siguad.icu/squad/duel"
+        ],
+        [
+          "Tier-list maker",
+          "https://armor.siguad.icu/squad/ranker"
+        ],
+        [
+          "Wiki",
+          "https://wiki.siguad.icu/"
+        ]
+      ],
+      "edition_line": "China + international editions",
+      "features": [
+        [
+          "01",
+          "3D armor + ballistics",
+          [
+            "Armor, internal components,",
+            "penetration and blast analysis."
+          ]
+        ],
+        [
+          "02",
+          "Vehicle duels",
+          [
+            "Compare vehicles and ammo.",
+            "Build your own tier lists."
+          ]
+        ],
+        [
+          "03",
+          "Shared game wiki",
+          [
+            "Vehicles, weapons and factions.",
+            "One connected knowledge base."
+          ]
         ]
       ]
     }

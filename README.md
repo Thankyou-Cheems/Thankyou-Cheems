@@ -6,6 +6,19 @@ I build practical tools for game communities and contribute reliability fixes to
 
 [Website](https://ruikang.wang) · [Email](mailto:me@ruikang.wang) · [LinkedIn](https://www.linkedin.com/in/ruikangwang/) · [X](https://x.com/thankyucheems)
 
+## GitHub contributions
+
+<a href="https://github.com/Thankyou-Cheems">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/contributions-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/contributions-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+    <img src="./assets/contributions-light.svg" alt="Isometric daily GitHub contribution calendar: 3,486 contributions from 2025-10-05 to 2026-10-07. Green levels match GitHub; heights are logarithmic." width="100%">
+  </picture>
+</a>
+
+<sub>Matches the public GitHub calendar; private activity is included when enabled in GitHub contribution settings. Counts include qualifying commits, pull requests, issues, reviews and other GitHub contribution events.</sub>
+
 ## Selected work
 
 <a href="https://bomana.ruikang.wang/">
@@ -23,18 +36,18 @@ A browser companion built around War Thunder’s official local HTTP interface a
 
 <sub>Bomana is an independent third-party project, not affiliated with or endorsed by Gaijin. Bombing and weapon references concern only in-game virtual mechanics.</sub>
 
-<a href="https://sigua.ruikang.wang/">
+<a href="https://siguad.icu/">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/sigua-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/sigua-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sigua-dark.svg">
-    <img src="./assets/sigua-light.svg" alt="Sigua. Original illustrative map artwork, not a product screenshot." width="100%">
+    <img src="./assets/sigua-light.svg" alt="SiguaD: dual-edition Squad vehicle catalogs, 3D armor and ballistics, vehicle duels and a shared wiki. Public product model artwork; not a UI screenshot." width="100%">
   </picture>
 </a>
 
-Map, line-of-sight and ballistics analysis tools for Squad. Original map illustration above; not a product screenshot.
+A live toolkit for Squad and its China edition: dual-edition vehicle catalogs, 3D armor and internal-component inspection, penetration and blast analysis, gunner-sight demos, vehicle duels, and a shared vehicle / weapon / faction wiki.
 
-[Visit Sigua](https://sigua.ruikang.wang/)
+[Portal](https://siguad.icu/) · [China edition](https://armor.siguad.icu/sigua/) · [International edition](https://armor.siguad.icu/squad/) · [Vehicle duels](https://armor.siguad.icu/squad/duel) · [Tier-list maker](https://armor.siguad.icu/squad/ranker) · [Wiki](https://wiki.siguad.icu/)
 
 ## Open-source contributions
 
