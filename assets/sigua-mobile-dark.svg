@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="510" viewBox="0 0 440 510" role="img" aria-labelledby="title desc">
+<title id="title">Sigua</title><desc id="desc">Sigua. Original illustrative map artwork, not a product screenshot.</desc>
+<defs><clipPath id="window"><rect x="24" y="250" width="392" height="226" rx="16"/></clipPath></defs>
+<rect x=".5" y=".5" width="439" height="509" rx="24" fill="#141c25" stroke="#33414f"/>
+<text x="24" y="39" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#a9b9c8">02 / SQUAD MAP TOOLS</text>
+<text x="24" y="88" font-family="DejaVu Sans,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-1.5" fill="#edf2f6">Sigua</text>
+<text x="24" y="124" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#edf2f6">Maps. Sightlines.</text>
+<text x="24" y="149" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#edf2f6">Ballistics.</text>
+<text x="24" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#a9b9c8">Map and visibility analysis</text>
+<text x="24" y="207" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#a9b9c8">for Squad.</text>
+<g clip-path="url(#window)"><rect x="24" y="250" width="392" height="226" fill="#20352f"/>
+<path d="M -26 215 C 124 150, 209 320, 456 225" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 253 C 124 188, 209 358, 456 263" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 291 C 124 226, 209 396, 456 301" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 329 C 124 264, 209 434, 456 339" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 367 C 124 302, 209 472, 456 377" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 405 C 124 340, 209 510, 456 415" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 443 C 124 378, 209 548, 456 453" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 481 C 124 416, 209 586, 456 491" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 519 C 124 454, 209 624, 456 529" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 557 C 124 492, 209 662, 456 567" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 595 C 124 530, 209 700, 456 605" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M -26 633 C 124 568, 209 738, 456 643" fill="none" stroke="#3a5347" stroke-width="1.2"/>
+<path d="M 278.8 230 C 149.44 330, 365.04 400, 192.56 501" fill="none" stroke="#598b91" stroke-width="30"/>
+<path d="M 82.8 408.2 C 165.12 414.98, 122.0 304.24, 220.0 322.32 S 290.56 401.42, 345.44 313.28000000000003" fill="none" stroke="#141c25" stroke-width="10" stroke-linecap="round"/><path d="M 82.8 408.2 C 165.12 414.98, 122.0 304.24, 220.0 322.32 S 290.56 401.42, 345.44 313.28000000000003" fill="none" stroke="#8be0bf" stroke-width="4" stroke-linecap="round"/>
+<circle cx="82.8" cy="408.2" r="8" fill="#73cfb4" stroke="#141c25" stroke-width="4"/>
+<circle cx="220.0" cy="322.32" r="8" fill="#73cfb4" stroke="#141c25" stroke-width="4"/>
+<circle cx="345.44" cy="313.28000000000003" r="8" fill="#73cfb4" stroke="#141c25" stroke-width="4"/>
+</g>
+<text x="24" y="496" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" font-weight="500" letter-spacing="1" fill="#a9b9c8">ORIGINAL MAP ILLUSTRATION</text>
+</svg>

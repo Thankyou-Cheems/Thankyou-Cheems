@@ -1,0 +1,132 @@
+{
+  "name": "Ruikang (Karl) Wang",
+  "education": "Incoming M.S. in AI, Columbia University — Spring 2027",
+  "intro": "I build practical tools for game communities and contribute reliability fixes to coding-agent infrastructure.",
+  "contacts": [
+    [
+      "Website",
+      "https://ruikang.wang"
+    ],
+    [
+      "Email",
+      "mailto:me@ruikang.wang"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/ruikangwang/"
+    ],
+    [
+      "X",
+      "https://x.com/thankyucheems"
+    ]
+  ],
+  "projects": [
+    {
+      "id": "bomana",
+      "name": "Bomana",
+      "kicker": "01 / FLIGHT-SIM COMPANION",
+      "subtitle": "A browser cockpit for War Thunder",
+      "mobile_subtitle": [
+        "A browser cockpit",
+        "for War Thunder"
+      ],
+      "lines": [
+        "Sortie timing. Navigation.",
+        "A small, read-only Windows Bridge."
+      ],
+      "tag": "BROWSER + GO",
+      "url": "https://bomana.ruikang.wang/",
+      "alt": "Bomana, a War Thunder simulator companion. Cropped screenshot from its public repository.",
+      "body": "A browser companion built around War Thunder’s official local HTTP interface and a read-only Windows Bridge. Lite / Standard source is public; Enhanced subscriber implementation and data stay private.",
+      "links": [
+        [
+          "Launch",
+          "https://bomana.ruikang.wang/launcher/"
+        ],
+        [
+          "Public source",
+          "https://github.com/Thankyou-Cheems/Bomana"
+        ],
+        [
+          "Releases",
+          "https://github.com/Thankyou-Cheems/Bomana/releases"
+        ],
+        [
+          "Privacy",
+          "https://github.com/Thankyou-Cheems/Bomana/blob/main/docs/PRIVACY.md"
+        ],
+        [
+          "Product details",
+          "https://bomana.ruikang.wang/#channels"
+        ]
+      ]
+    },
+    {
+      "id": "sigua",
+      "name": "Sigua",
+      "kicker": "02 / SQUAD MAP TOOLS",
+      "subtitle": "Maps. Sightlines. Ballistics.",
+      "mobile_subtitle": [
+        "Maps. Sightlines.",
+        "Ballistics."
+      ],
+      "lines": [
+        "Map and visibility analysis",
+        "for Squad."
+      ],
+      "tag": "SQUAD MAP TOOLS",
+      "url": "https://sigua.ruikang.wang/",
+      "alt": "Sigua. Original illustrative map artwork, not a product screenshot.",
+      "body": "Map, line-of-sight and ballistics analysis tools for Squad. Original map illustration above; not a product screenshot.",
+      "links": [
+        [
+          "Visit Sigua",
+          "https://sigua.ruikang.wang/"
+        ]
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "repo": "gastownhall/beads",
+      "name": "beads",
+      "summary": "Reliability fixes for structured task memory used by coding agents.",
+      "items": [
+        [
+          2146,
+          "Dolt-native maintenance checks",
+          "merged"
+        ],
+        [
+          1782,
+          "Non-interactive fingerprint repair",
+          "merged"
+        ],
+        [
+          1695,
+          "Sync-branch consistency checks",
+          "merged"
+        ]
+      ]
+    },
+    {
+      "repo": "EasyTier/EasyTier",
+      "name": "EasyTier",
+      "summary": "Magisk route-rule idempotency and module-status fixes.",
+      "items": [
+        [
+          1927,
+          "Proposed fix",
+          "open"
+        ]
+      ]
+    }
+  ],
+  "tools": [
+    "Python",
+    "TypeScript",
+    "Go",
+    "Rust",
+    "C++"
+  ]
+}
