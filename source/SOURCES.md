@@ -2,14 +2,15 @@
 
 The card layout, typography treatment and contribution-chart geometry are original work for this profile. No code or artwork was copied from PekingSpades/PekingSpades; its README provided a reference for a compact portfolio and theme-aware cards.
 
-## Bomana screenshot
+## Bomana launcher screenshot
+- Public project: https://bomana.ruikang.wang/launcher/ and https://github.com/Thankyou-Cheems/Bomana
+- Source: owner-selected December 21, 2026 public-facing launcher capture (J-35 illustration; Web 1.34.1 / Bridge 1.9.3 shown). Source SHA-256: 1b6cfcfe39d161e04e6a4bf501b199b14755d4f9bfb0df1b2e00724d94853329.
+- Resolution: 1280 × 720. Resize to 960 × 540 and convert to JPEG (sharp / mozjpeg, quality 84); no interface data added or modified. The image shows the public launcher, not implementation details or an in-match UI.
+- The owner approved the J-35 artwork for this profile. Lite and Standard source is public; Enhanced implementation and data remain private.
+- \`bomana-preview.jpg.b64\` contains the self-contained preview input.
 
-- Public repository: https://github.com/Thankyou-Cheems/Bomana
-- Source image: https://github.com/Thankyou-Cheems/Bomana/blob/main/docs/assets/shots/web-app-current.webp (blob 693f6a4869efa67fb62b013cadbc5574410bed18, verified December 22, 2026)
-- Source image resolution: 1280 × 2089.
-- Preview transformation: crop top 1280 × 950, resize within 880 × 654, encode JPEG quality 83 (sharp / mozjpeg), then base64. No interface elements or data were invented or replaced.
-- The screenshot is public marketing material. It does not imply that all pictured functionality is included in the public source. Lite / Standard source is public; Enhanced implementation and data remain private.
-- `bomana-preview.jpg.b64` is the self-contained preview input. SVG output embeds it; no external image fetch is required.
+## Experience
+- The owner approved a concise public description of their Tencent IEG technical game design internship. No internal project assets, issue identifiers, code, logs, metrics, or unpublished feature descriptions are included.
 
 ## SiguaD / 丝瓜地
 

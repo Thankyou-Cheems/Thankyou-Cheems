@@ -1,7 +1,7 @@
 {
   "name": "Ruikang (Karl) Wang",
   "education": "Incoming M.S. in AI, Columbia University — Spring 2027",
-  "intro": "I work on gameplay software and build independent tools for players, along with native Windows utilities and reliability fixes for open-source developer tools.",
+  "intro": "I build gameplay software, interactive 3D products and developer tools, with an interest in applied AI and reliable multiplayer systems.",
   "contacts": [
     [
       "Website",
@@ -36,7 +36,7 @@
       ],
       "tag": "BROWSER + GO",
       "url": "https://bomana.ruikang.wang/",
-      "alt": "Bomana flight companion, showing a cropped screenshot from its current public repository.",
+      "alt": "Bomana launcher featuring its J-35 illustration and the Lite, Standard and Enhanced editions. Public-facing launcher screenshot.",
       "body": "An independent browser companion for War Thunder, with a read-only Go Bridge, desktop overlay and mobile pairing. Lite and Standard are open source; Enhanced implementation and data remain private.",
       "links": [
         [
@@ -59,7 +59,8 @@
           "Product details",
           "https://bomana.ruikang.wang/#channels"
         ]
-      ]
+      ],
+      "caption": "DEC 2026 LAUNCHER · J-35 ARTWORK"
     },
     {
       "id": "sigua",
@@ -241,5 +242,12 @@
       "https://github.com/Thankyou-Cheems/FIUP",
       "Text-anchor patch protocol for chat-only coding workflows."
     ]
+  ],
+  "experience": [
+    {
+      "role": "Technical Game Design Intern",
+      "organization": "Tencent IEG",
+      "description": "Contributing to gameplay development for the Chinese edition of Squad (战术小队：破晓攻势), with a focus on multiplayer gameplay, player-facing interfaces, technical design, and validation."
+    }
   ]
 }

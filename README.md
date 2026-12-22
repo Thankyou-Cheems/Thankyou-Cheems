@@ -2,18 +2,24 @@
 
 Incoming M.S. in AI, Columbia University — Spring 2027
 
-I work on gameplay software and build independent tools for players, along with native Windows utilities and reliability fixes for open-source developer tools.
+I build gameplay software, interactive 3D products and developer tools, with an interest in applied AI and reliable multiplayer systems.
 
 [Website](https://ruikang.wang) · [Email](mailto:me@ruikang.wang) · [LinkedIn](https://www.linkedin.com/in/ruikangwang/) · [X](https://x.com/thankyucheems)
 
-## Selected work
+## Experience
+
+**Technical Game Design Intern · Tencent IEG**
+
+Contributing to gameplay development for the Chinese edition of Squad (战术小队：破晓攻势), with a focus on multiplayer gameplay, player-facing interfaces, technical design, and validation.
+
+## Independent projects
 
 <a href="https://bomana.ruikang.wang/">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/bomana-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/bomana-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/bomana-dark.svg">
-    <img src="./assets/bomana-light.svg" alt="Bomana flight companion, showing a cropped screenshot from its current public repository." width="100%">
+    <img src="./assets/bomana-light.svg" alt="Bomana launcher featuring its J-35 illustration and the Lite, Standard and Enhanced editions. Public-facing launcher screenshot." width="100%">
   </picture>
 </a>
 

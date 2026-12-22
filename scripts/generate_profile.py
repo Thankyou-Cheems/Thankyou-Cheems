@@ -34,8 +34,8 @@ def card(p, dark, mobile):
         out.append(f'<rect x="{left}" y="292" width="172" height="28" rx="14" fill="{accent}"/>')
         text(left+14,311,p['tag'],11,'#182d32',700,1)
     if p['id']=='bomana':
-        out.append(f'<image x="{x}" y="{y}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMin slice" clip-path="url(#window)" xlink:href="data:image/jpeg;base64,{PHOTO}"/>')
-        caption='PUBLIC PRODUCT SCREENSHOT · CROPPED'
+        out.append(f'<image x="{x}" y="{y}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid meet" clip-path="url(#window)" xlink:href="data:image/jpeg;base64,{PHOTO}"/>')
+        caption=p.get('caption','PUBLIC PRODUCT SCREENSHOT · CROPPED')
     elif p['id']=='azoth':
         out.append(f'<rect x="{x}" y="{y}" width="{pw}" height="{ph}" rx="16" fill="#171c22"/>')
         out.append(f'<image x="{x+16}" y="{y+15}" width="{pw-32}" height="{ph-30}" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,{OLED}"/>')
@@ -90,7 +90,12 @@ for mobile in [False,True]:
     for dark in [False,True]:
         name='contributions'+('-mobile' if mobile else '')+('-dark' if dark else '-light')+'.svg'
         (OUT/name).write_text(render_calendar(calendar,dark,mobile))
-readme=[f'# {D["name"]}',D['education'],D['intro'],' · '.join(f'[{s}]({u})' for s,u in D['contacts']), '## Selected work']
+readme=[f'# {D["name"]}',D['education'],D['intro'],' · '.join(f'[{s}]({u})' for s,u in D['contacts'])]
+if D.get('experience'):
+    readme += ['## Experience']
+    for job in D['experience']:
+        readme += [f'**{job["role"]} · {job["organization"]}**',job['description']]
+readme += ['## Independent projects']
 
 for p in D['projects']:
     for mobile in [False, True]:
