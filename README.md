@@ -1,4 +1,4 @@
-# Rick Wang
+# Ruikang (Rick) Wang
 
 Incoming M.S. in AI, Columbia University — Spring 2027
 
