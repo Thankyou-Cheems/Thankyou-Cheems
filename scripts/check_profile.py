@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline structural, asset-safety and deterministic-generation checks."""
-import hashlib, re, subprocess, sys
+import hashlib, json, re, subprocess, sys
 from pathlib import Path
 import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
@@ -22,7 +22,11 @@ for rel in re.findall(r'(?:src|srcset)="\./([^"]+)"',s): assert (ROOT/rel).is_fi
 assert 'Incoming M.S. in AI, Columbia University — Spring 2027' in s
 assert s.index('not affiliated')<s.index('sigua-light.svg')
 assert 'gastownhall/beads' in s and 'steveyegge/beads' not in s
-assert len(paths)==17
-assert len(re.findall('— merged',s))==3 and len(re.findall('— open',s))==1
+profile=json.loads((ROOT/'source/profile.json').read_text(encoding='utf-8'))
+assert len(paths)==1+4*(len(profile['projects'])+2)
+for state in ('merged','open','closed'):
+    expected=sum(item[2]==state for c in profile['contributions'] for item in c['items'])
+    assert len(re.findall(f'— {state}',s))==expected
+assert profile['contributions_checked'] in s
 assert all(x not in s for x in ['komarev.com','shields.io','typing-svg','token','cost','DAU'])
-print('PASS: 16 safe SVGs, README paths, content constraints, dated PR states, deterministic generation.')
+print('PASS: safe SVGs, README paths, content constraints, dated PR states, deterministic generation.')

@@ -1,7 +1,7 @@
 {
   "name": "Ruikang (Karl) Wang",
   "education": "Incoming M.S. in AI, Columbia University — Spring 2027",
-  "intro": "I build practical tools for game communities and contribute reliability fixes to coding-agent infrastructure.",
+  "intro": "I work on gameplay software and build independent tools for players, along with native Windows utilities and reliability fixes for open-source developer tools.",
   "contacts": [
     [
       "Website",
@@ -36,8 +36,8 @@
       ],
       "tag": "BROWSER + GO",
       "url": "https://bomana.ruikang.wang/",
-      "alt": "Bomana, a War Thunder simulator companion. Cropped screenshot from its public repository.",
-      "body": "A browser companion built around War Thunder’s official local HTTP interface and a read-only Windows Bridge. Lite / Standard source is public; Enhanced subscriber implementation and data stay private.",
+      "alt": "Bomana flight companion, showing a cropped screenshot from its current public repository.",
+      "body": "An independent browser companion for War Thunder, with a read-only Go Bridge, desktop overlay and mobile pairing. Lite and Standard are open source; Enhanced implementation and data remain private.",
       "links": [
         [
           "Launch",
@@ -76,11 +76,15 @@
       "tag": "SQUAD COMMUNITY TOOLKIT",
       "url": "https://siguad.icu/",
       "alt": "SiguaD: dual-edition Squad vehicle catalogs, 3D armor and ballistics, vehicle duels and a shared wiki. Public product model artwork; not a UI screenshot.",
-      "body": "A live toolkit for Squad and its China edition: dual-edition vehicle catalogs, 3D armor and internal-component inspection, penetration and blast analysis, gunner-sight demos, vehicle duels, and a shared vehicle / weapon / faction wiki.",
+      "body": "My independent, browser-native 3D field guide for Squad players. Explore vehicle models and component layouts, compare the international and Chinese editions, or browse the shared wiki. Product code is public; research and raw assets are kept separate.",
       "links": [
         [
           "Portal",
           "https://siguad.icu/"
+        ],
+        [
+          "Public source",
+          "https://github.com/Thankyou-Cheems/SiguaArmor"
         ],
         [
           "China edition",
@@ -101,6 +105,10 @@
         [
           "Wiki",
           "https://wiki.siguad.icu/"
+        ],
+        [
+          "Product navigator",
+          "https://siguad.icu/navigator"
         ]
       ],
       "edition_line": "China + international editions",
@@ -130,6 +138,34 @@
           ]
         ]
       ]
+    },
+    {
+      "id": "azoth",
+      "name": "AzothDesk",
+      "kicker": "03 / NATIVE DESKTOP UTILITY",
+      "subtitle": "A small Windows tray utility",
+      "mobile_subtitle": [
+        "A small Windows",
+        "tray utility"
+      ],
+      "lines": [
+        "Live keyboard OLED telemetry.",
+        "Home and End without holding Fn."
+      ],
+      "tag": "C++ / WIN32",
+      "url": "https://github.com/Thankyou-Cheems/AzothDesk",
+      "alt": "AzothDesk: actual sample OLED frame from the public repository, showing CPU, GPU and disk usage.",
+      "body": "A portable C++/Win32 tray utility for the wired ROG Azoth X. It displays live CPU, GPU and disk usage on the keyboard OLED and optionally remaps navigation keys. No network client, extra driver or installer.",
+      "links": [
+        [
+          "Public source",
+          "https://github.com/Thankyou-Cheems/AzothDesk"
+        ],
+        [
+          "Portable download",
+          "https://github.com/Thankyou-Cheems/AzothDesk/releases/latest/download/AzothDesk-win-x64.zip"
+        ]
+      ]
     }
   ],
   "contributions": [
@@ -156,6 +192,18 @@
       ]
     },
     {
+      "repo": "yuaotian/antigravity-proxy",
+      "name": "antigravity-proxy",
+      "summary": "Windows networking configuration and routing improvements.",
+      "items": [
+        [
+          39,
+          "Configuration UI and routing rules",
+          "merged"
+        ]
+      ]
+    },
+    {
       "repo": "EasyTier/EasyTier",
       "name": "EasyTier",
       "summary": "Magisk route-rule idempotency and module-status fixes.",
@@ -174,5 +222,24 @@
     "Go",
     "Rust",
     "C++"
+  ],
+  "contributions_checked": "December 22, 2026",
+  "contributions_checked_short": "DEC 22, 2026",
+  "additional_projects": [
+    [
+      "WinstyleS",
+      "https://github.com/Thankyou-Cheems/WinstyleS",
+      "Local Windows settings migration with preview, selective import and rollback records."
+    ],
+    [
+      "Gitsub",
+      "https://github.com/Thankyou-Cheems/Gitsub",
+      "Go CLI and web tool for sparse Git checkout."
+    ],
+    [
+      "FIUP",
+      "https://github.com/Thankyou-Cheems/FIUP",
+      "Text-anchor patch protocol for chat-only coding workflows."
+    ]
   ]
 }

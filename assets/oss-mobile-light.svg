@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" role="img" aria-labelledby="title desc"><title id="title">Open-source contributions</title><desc id="desc">Three merged beads contributions and one open EasyTier pull request by Thankyou-Cheems. Status checked October 7, 2026.</desc>
-<rect x=".5" y=".5" width="439" height="249" rx="24" fill="#f5f3ed" stroke="#d6dedb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="302" viewBox="0 0 440 302" role="img" aria-labelledby="title desc"><title id="title">Open-source contributions</title><desc id="desc">Selected upstream pull requests by Thankyou-Cheems. Status checked December 22, 2026.</desc>
+<rect x=".5" y=".5" width="439" height="301" rx="24" fill="#f5f3ed" stroke="#d6dedb"/>
 <text x="24" y="33" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="700" fill="#526570">OPEN-SOURCE CONTRIBUTIONS</text>
-<text x="24" y="76" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" fill="#172a36">beads</text>
-<text x="184" y="76" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" fill="#28755a">3 merged</text>
-<text x="24" y="104" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#526570">#2146 / #1782 / #1695</text>
-<text x="24" y="160" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" fill="#172a36">EasyTier</text>
-<text x="184" y="160" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" fill="#99712a">1 open</text>
-<text x="24" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#526570">#1927</text>
-<text x="24" y="231" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" font-weight="400" fill="#526570">THANKYOU-CHEEMS · CHECKED OCT 7, 2026</text>
+<text x="24" y="76" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#172a36">beads</text>
+<text x="24" y="101" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="600" fill="#28755a">3 merged</text>
+<text x="118" y="101" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#526570">#2146 / #1782 / #1695</text>
+<text x="24" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#172a36">antigravity-proxy</text>
+<text x="24" y="183" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="600" fill="#28755a">1 merged</text>
+<text x="118" y="183" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#526570">#39</text>
+<text x="24" y="240" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#172a36">EasyTier</text>
+<text x="24" y="265" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="600" fill="#99712a">1 open</text>
+<text x="118" y="265" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#526570">#1927</text>
+<text x="24" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" font-weight="400" fill="#526570">THANKYOU-CHEEMS · CHECKED DEC 22, 2026</text>
 </svg>

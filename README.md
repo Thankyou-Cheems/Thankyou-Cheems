@@ -2,22 +2,9 @@
 
 Incoming M.S. in AI, Columbia University — Spring 2027
 
-I build practical tools for game communities and contribute reliability fixes to coding-agent infrastructure.
+I work on gameplay software and build independent tools for players, along with native Windows utilities and reliability fixes for open-source developer tools.
 
 [Website](https://ruikang.wang) · [Email](mailto:me@ruikang.wang) · [LinkedIn](https://www.linkedin.com/in/ruikangwang/) · [X](https://x.com/thankyucheems)
-
-## GitHub contributions
-
-<a href="https://github.com/Thankyou-Cheems">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/contributions-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/contributions-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
-    <img src="./assets/contributions-light.svg" alt="Isometric daily GitHub contribution calendar: 3,486 contributions from 2025-10-05 to 2026-10-07. Green levels match GitHub; heights are logarithmic." width="100%">
-  </picture>
-</a>
-
-<sub>Matches the public GitHub calendar; private activity is included when enabled in GitHub contribution settings. Counts include qualifying commits, pull requests, issues, reviews and other GitHub contribution events.</sub>
 
 ## Selected work
 
@@ -26,11 +13,11 @@ I build practical tools for game communities and contribute reliability fixes to
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/bomana-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/bomana-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/bomana-dark.svg">
-    <img src="./assets/bomana-light.svg" alt="Bomana, a War Thunder simulator companion. Cropped screenshot from its public repository." width="100%">
+    <img src="./assets/bomana-light.svg" alt="Bomana flight companion, showing a cropped screenshot from its current public repository." width="100%">
   </picture>
 </a>
 
-A browser companion built around War Thunder’s official local HTTP interface and a read-only Windows Bridge. Lite / Standard source is public; Enhanced subscriber implementation and data stay private.
+An independent browser companion for War Thunder, with a read-only Go Bridge, desktop overlay and mobile pairing. Lite and Standard are open source; Enhanced implementation and data remain private.
 
 [Launch](https://bomana.ruikang.wang/launcher/) · [Public source](https://github.com/Thankyou-Cheems/Bomana) · [Releases](https://github.com/Thankyou-Cheems/Bomana/releases) · [Privacy](https://github.com/Thankyou-Cheems/Bomana/blob/main/docs/PRIVACY.md) · [Product details](https://bomana.ruikang.wang/#channels)
 
@@ -45,9 +32,28 @@ A browser companion built around War Thunder’s official local HTTP interface a
   </picture>
 </a>
 
-A live toolkit for Squad and its China edition: dual-edition vehicle catalogs, 3D armor and internal-component inspection, penetration and blast analysis, gunner-sight demos, vehicle duels, and a shared vehicle / weapon / faction wiki.
+My independent, browser-native 3D field guide for Squad players. Explore vehicle models and component layouts, compare the international and Chinese editions, or browse the shared wiki. Product code is public; research and raw assets are kept separate.
 
-[Portal](https://siguad.icu/) · [China edition](https://armor.siguad.icu/sigua/) · [International edition](https://armor.siguad.icu/squad/) · [Vehicle duels](https://armor.siguad.icu/squad/duel) · [Tier-list maker](https://armor.siguad.icu/squad/ranker) · [Wiki](https://wiki.siguad.icu/)
+[Portal](https://siguad.icu/) · [Public source](https://github.com/Thankyou-Cheems/SiguaArmor) · [China edition](https://armor.siguad.icu/sigua/) · [International edition](https://armor.siguad.icu/squad/) · [Vehicle duels](https://armor.siguad.icu/squad/duel) · [Tier-list maker](https://armor.siguad.icu/squad/ranker) · [Wiki](https://wiki.siguad.icu/) · [Product navigator](https://siguad.icu/navigator)
+
+<a href="https://github.com/Thankyou-Cheems/AzothDesk">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/azoth-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/azoth-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/azoth-dark.svg">
+    <img src="./assets/azoth-light.svg" alt="AzothDesk: actual sample OLED frame from the public repository, showing CPU, GPU and disk usage." width="100%">
+  </picture>
+</a>
+
+A portable C++/Win32 tray utility for the wired ROG Azoth X. It displays live CPU, GPU and disk usage on the keyboard OLED and optionally remaps navigation keys. No network client, extra driver or installer.
+
+[Public source](https://github.com/Thankyou-Cheems/AzothDesk) · [Portable download](https://github.com/Thankyou-Cheems/AzothDesk/releases/latest/download/AzothDesk-win-x64.zip)
+
+### More developer tools
+
+- **[WinstyleS](https://github.com/Thankyou-Cheems/WinstyleS)** — Local Windows settings migration with preview, selective import and rollback records.
+- **[Gitsub](https://github.com/Thankyou-Cheems/Gitsub)** — Go CLI and web tool for sparse Git checkout.
+- **[FIUP](https://github.com/Thankyou-Cheems/FIUP)** — Text-anchor patch protocol for chat-only coding workflows.
 
 ## Open-source contributions
 
@@ -56,7 +62,7 @@ A live toolkit for Squad and its China edition: dual-edition vehicle catalogs, 3
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/oss-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/oss-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg">
-    <img src="./assets/oss-light.svg" alt="Open-source contributions: three merged beads pull requests and one open EasyTier pull request. Status checked October 7, 2026." width="100%">
+    <img src="./assets/oss-light.svg" alt="Open-source contributions: 4 merged, 1 open pull requests. Status checked December 22, 2026." width="100%">
   </picture>
 </a>
 
@@ -66,12 +72,29 @@ A live toolkit for Squad and its China edition: dual-edition vehicle catalogs, 3
 - [Non-interactive fingerprint repair · #1782](https://github.com/gastownhall/beads/pull/1782) — merged
 - [Sync-branch consistency checks · #1695](https://github.com/gastownhall/beads/pull/1695) — merged
 
+**[antigravity-proxy](https://github.com/yuaotian/antigravity-proxy)** · Windows networking configuration and routing improvements.
+
+- [Configuration UI and routing rules · #39](https://github.com/yuaotian/antigravity-proxy/pull/39) — merged
+
 **[EasyTier](https://github.com/EasyTier/EasyTier)** · Magisk route-rule idempotency and module-status fixes.
 
 - [Proposed fix · #1927](https://github.com/EasyTier/EasyTier/pull/1927) — open
 
+<sub>Contributions as Thankyou-Cheems. PR status last checked December 22, 2026.</sub>
+
 **Tools:** Python · TypeScript · Go · Rust · C++
 
-<sub>Contributions as Thankyou-Cheems. PR status last checked October 7, 2026.</sub>
+## GitHub contributions
+
+<a href="https://github.com/Thankyou-Cheems">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/contributions-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/contributions-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+    <img src="./assets/contributions-light.svg" alt="Isometric daily GitHub contribution calendar: 4,532 contributions from 2025-12-21 to 2026-12-22. Green levels match GitHub; heights are logarithmic." width="100%">
+  </picture>
+</a>
+
+<sub>Public calendar snapshot, 2025-12-21 to 2026-12-22; private activity appears only as aggregated counts when enabled. Counts include qualifying commits, pull requests, issues, reviews and other contributions.</sub>
 
 <!-- Generated by scripts/generate_profile.py from source/profile.json. -->

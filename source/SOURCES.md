@@ -5,9 +5,9 @@ The card layout, typography treatment and contribution-chart geometry are origin
 ## Bomana screenshot
 
 - Public repository: https://github.com/Thankyou-Cheems/Bomana
-- Source image: https://github.com/Thankyou-Cheems/Bomana/blob/dcf90c8929d84cbf370a99ff6d8b57631649102c/docs/assets/shots/web-app-current.webp
+- Source image: https://github.com/Thankyou-Cheems/Bomana/blob/main/docs/assets/shots/web-app-current.webp (blob 693f6a4869efa67fb62b013cadbc5574410bed18, verified December 22, 2026)
 - Source image resolution: 1280 × 2089.
-- Preview transformation: crop top 1280 × 950, resize within 880 × 654, encode JPEG quality 83 (Pillow, optimized), then base64. No interface elements or data were invented or replaced.
+- Preview transformation: crop top 1280 × 950, resize within 880 × 654, encode JPEG quality 83 (sharp / mozjpeg), then base64. No interface elements or data were invented or replaced.
 - The screenshot is public marketing material. It does not imply that all pictured functionality is included in the public source. Lite / Standard source is public; Enhanced implementation and data remain private.
 - `bomana-preview.jpg.b64` is the self-contained preview input. SVG output embeds it; no external image fetch is required.
 
@@ -24,18 +24,25 @@ The card layout, typography treatment and contribution-chart geometry are origin
 - The source site attributes game assets to Offworld Industries and corresponding rights holders, with China-edition materials attributed to Tencent and corresponding rights holders. Public availability is not a transfer of copyright or blanket relicensing.
 - No private Sigua repository was read for this profile.
 
+## AzothDesk
+- Public repository: https://github.com/Thankyou-Cheems/AzothDesk
+- Source: public \`oled.png\` (blob 7aa83b97414553d1955c75eae17a244d07e181ef); exact local copy verified against GitHub on December 22, 2026.
+- The original sample OLED frame contains CPU/GPU/disk example readings; not a live screenshot or benchmark.
+- \`azoth-oled.png.b64\` is the original public PNG encoded as base64. The new card embeds it in each of four theme/viewport SVGs.
+
 ## Contributions
 
-PR authors and states checked October 7, 2026 through GitHub:
+PR authors and states checked December 22, 2026 through GitHub:
 
 - https://github.com/gastownhall/beads/pull/2146 — Thankyou-Cheems, merged
 - https://github.com/gastownhall/beads/pull/1782 — Thankyou-Cheems, merged
 - https://github.com/gastownhall/beads/pull/1695 — Thankyou-Cheems, merged
+- https://github.com/yuaotian/antigravity-proxy/pull/39 — Thankyou-Cheems, merged
 - https://github.com/EasyTier/EasyTier/pull/1927 — Thankyou-Cheems, open
 
 ## Maintenance
 
-Edit `source/profile.json`, then run `python3 scripts/generate_profile.py` from any working directory. The generator uses only the Python standard library and creates `README.md` plus sixteen SVGs. There is no scheduled job or new CI workflow. PR statuses are a dated snapshot and should be rechecked when edited.
+Edit `source/profile.json`, then run `python3 scripts/generate_profile.py` from any working directory. The generator uses only the Python standard library and creates `README.md` plus twenty SVGs. There is no scheduled job or new CI workflow. PR statuses are a dated snapshot and should be rechecked when edited.
 
 ## Daily contribution calendar
 
