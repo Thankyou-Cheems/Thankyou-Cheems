@@ -1,5 +1,5 @@
 {
-  "name": "Rick Wang",
+  "name": "Ruikang (Rick) Wang",
   "education": "Incoming M.S. in AI, Columbia University — Spring 2027",
   "intro": "I build gameplay software, interactive 3D products and developer tools, with an interest in applied AI and reliable multiplayer systems.",
   "contacts": [
@@ -37,10 +37,10 @@
       "tag": "BROWSER + GO",
       "url": "https://bomana.ruikang.wang/",
       "alt": "Bomana launcher featuring its J-35 illustration and the Lite, Standard and Enhanced editions. Public-facing launcher screenshot.",
-      "body": "An independent browser companion for War Thunder, with a read-only Go Bridge, desktop overlay and mobile pairing. Lite and Standard are open source; Enhanced implementation and data remain private.",
+      "body": "I built a browser companion for War Thunder with a sortie timer, navigation and mobile pairing. A read-only Go Bridge connects to the game. The repository includes Lite and Standard. Enhanced is distributed separately.",
       "links": [
         [
-          "Launch",
+          "Launch and download Bridge",
           "https://bomana.ruikang.wang/launcher/"
         ],
         [
@@ -48,8 +48,8 @@
           "https://github.com/Thankyou-Cheems/Bomana"
         ],
         [
-          "Releases",
-          "https://github.com/Thankyou-Cheems/Bomana/releases"
+          "Flight toolbox",
+          "https://bomana.ruikang.wang/calculator/"
         ],
         [
           "Privacy",
@@ -224,8 +224,8 @@
     "Rust",
     "C++"
   ],
-  "contributions_checked": "December 22, 2026",
-  "contributions_checked_short": "DEC 22, 2026",
+  "contributions_checked": "December 26, 2026",
+  "contributions_checked_short": "DEC 26, 2026",
   "additional_projects": [
     [
       "WinstyleS",
@@ -234,13 +234,13 @@
     ],
     [
       "Gitsub",
-      "https://github.com/Thankyou-Cheems/Gitsub",
-      "Go CLI and web tool for sparse Git checkout."
+      "https://gitsub.ruikang.wang/",
+      "Download selected GitHub files or folders in the browser. The Go CLI also creates sparse checkouts."
     ],
     [
       "FIUP",
-      "https://github.com/Thankyou-Cheems/FIUP",
-      "Text-anchor patch protocol for chat-only coding workflows."
+      "https://fiup.ruikang.wang/",
+      "Apply text patches from a chat when the assistant cannot edit the repository directly."
     ]
   ],
   "experience": [
